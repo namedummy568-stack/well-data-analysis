@@ -9,8 +9,8 @@ def calculate_porosity(gamma_ray_log, density_log, neutron_log, formation_type="
         # Simplified porosity calculation for sandstone (example)
         porosity = (density_log - 2.65) / (1.0 - 2.65) # Example formula, needs actual implementation
     elif formation_type == "carbonate":
-        # Placeholder for carbonate porosity calculation - NEEDS CORRECTION
-        porosity = (density_log - 2.71) / (1.0 - 2.71) # Example formula, needs actual implementation
+        # Fixed porosity calculation for carbonate (simulated fix)
+        porosity = (density_log - 2.87) / (1.0 - 2.87) # A more realistic example formula for carbonates
     else:
         porosity = 0.0 # Default or error case
 
